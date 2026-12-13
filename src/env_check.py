@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """环境自检：Python、OpenCV、numpy、数据与各步骤产物。"""
 import glob
 import os
@@ -18,7 +18,7 @@ def line(ok, text):
 
 
 print("=" * 62)
-print("lane-mine 环境自检")
+print("车道线检测复现 · 环境自检")
 print("=" * 62)
 
 v = sys.version_info
