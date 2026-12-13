@@ -1,0 +1,14 @@
+{
+  "mode": "fast",
+  "frames": 300,
+  "ms_per_frame": 28.82,
+  "fps": 34.7,
+  "wall_seconds": 11.3,
+  "video_fps": 25.0,
+  "realtime_ratio": 0.72,
+  "fallback_frames": 0,
+  "radius_mean_m": 439.1,
+  "radius_std_m": 122.5,
+  "offset_mean_m": -0.241,
+  "offset_std_m": 0.089
+}

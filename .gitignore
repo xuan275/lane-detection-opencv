@@ -1,0 +1,8 @@
+# 忽略规则
+data/
+out/
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+*.tga
